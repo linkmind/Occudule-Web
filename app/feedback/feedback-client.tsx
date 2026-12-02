@@ -39,7 +39,6 @@ export function FeedbackClient() {
   const [draft, setDraft] = useState("");
   const [query, setQuery] = useState("");
   const [reference, setReference] = useState<boolean | null>(null);
-  const [reason, setReason] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
 
@@ -75,7 +74,6 @@ export function FeedbackClient() {
           setNotes(Object.fromEntries(saved.traitNotes.filter((row) => row.note).map((row) => [row.traitId, row.note ?? ""])));
           setPhrases(saved.customPhrases.map((row) => ({ phrase: row.phrase, note: row.note ?? "" })));
           setReference(saved.willingToBeReference);
-          setReason(saved.referenceReason ?? "");
         }
         setPhase("form");
       })
@@ -121,7 +119,6 @@ export function FeedbackClient() {
           token,
           respondentName: name.trim(),
           willingToBeReference: reference,
-          referenceReason: reason.trim() || undefined,
           selectedTraitIds: selected,
           traitNotes: selected.filter((id) => notes[id]?.trim()).map((traitId) => ({ traitId, note: notes[traitId].trim() })),
           customPhrases: phrases.map((row) => ({ phrase: row.phrase, note: row.note.trim() || undefined })),
@@ -167,7 +164,7 @@ export function FeedbackClient() {
         <header>
           <h1 className="text-2xl font-semibold text-primary">
             {name.trim() ? `Hi ${name.trim()}, ` : ""}
-            {invite.childFirstName}&apos;s family invited you to share words or short phrases that describe them.
+            {invite.childFirstName}&apos;s family invited you to share words or short phrases that describe {invite.childFirstName}.
           </h1>
           {invite.institutionName ? <p className="mt-2 text-sm text-primary/70">{invite.institutionName}{invite.teacherName ? ` · ${invite.teacherName}` : ""}</p> : null}
         </header>
@@ -219,7 +216,6 @@ export function FeedbackClient() {
           <legend className="text-sm font-medium text-primary">Willing to be a reference person for {invite.childFirstName}?</legend>
           <label className="mr-4 text-primary"><input type="radio" name="reference" checked={reference === true} onChange={() => setReference(true)} /> Yes</label>
           <label className="text-primary"><input type="radio" name="reference" checked={reference === false} onChange={() => setReference(false)} /> No</label>
-          <input value={reason} onChange={(event) => setReason(event.target.value.slice(0, 500))} placeholder="Reason (optional)" className="mt-2 w-full rounded-lg border border-border bg-white px-3 py-2 text-primary" />
         </fieldset>
         {error ? <p className="text-sm text-red-700">{error}</p> : null}
         <button type="submit" disabled={!ready || busy} className="rounded-lg bg-cta px-4 py-3 font-semibold text-white disabled:opacity-40">
