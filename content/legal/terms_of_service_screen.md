@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last Updated: April 26, 2026**
+**Last Updated: December 11, 2026**
 
 ---
 
@@ -24,10 +24,11 @@ By signing in with Apple, Google, or Microsoft (or any method we offer), you con
 
 - You must be at least **18 years old** (or the age of majority where you live), whichever is higher, to create an account.
 - Occudule is intended for **parents and legal guardians** to manage family and school-related schedules. It is not directed at children as an independent user product.
+- A parent or guardian may create a **child sign-in** linked to one child. You are responsible for that sign-in, for the people you invite into a family group, and for their use of the shared family information. A child cannot register an independent Occudule account.
 
 ### 2.2 Account accuracy
 
-- You are responsible for the accuracy of information you provide, including child profiles, schools, and keywords used to identify relevant email.
+- You are responsible for the accuracy of information you provide, including child profiles, schools, and teacher’s names used to identify relevant email.
 - Accurate information helps automated features (such as email-based event extraction) work as designed; you remain responsible for verifying important dates and commitments.
 
 ### 2.3 Security
@@ -46,7 +47,7 @@ By signing in with Apple, Google, or Microsoft (or any method we offer), you con
 
 ### 3.1 Where purchases are processed
 
-- Paid subscriptions and other digital offerings in the mobile app are purchased **only** as in-app purchases through the **Apple App Store** or **Google Play** (as applicable to your device). We do not collect payment card or bank details in the app for those purchases.
+- Paid subscriptions, extra photo-storage packs, and other digital offerings in the mobile app are purchased **only** as in-app purchases through the **Apple App Store** or **Google Play** (as applicable to your device). We do not collect payment card or bank details in the app for those purchases.
 - Your payment relationship for those purchases is with **Apple** or **Google** under their respective terms, privacy policies, and billing rules. Outvblue does **not** receive or store your full payment card number for those in-app purchases.
 - We use **RevenueCat** together with Apple’s and Google’s platform APIs to validate subscription status and entitlements on our servers. RevenueCat acts as a subscription-management and analytics partner; it does **not** replace the App Store or Google Play as the payment processor, and it receives subscription identifiers and related metadata—not your underlying payment credentials from the store.
 - **In-app subscriptions are not billed through Stripe** or other direct card-on-file payments to Outvblue; payment for those subscriptions is completed **only** through Apple or Google, as described above.
@@ -83,7 +84,7 @@ Occudule and its branding, software, and content we create are owned by us or ou
 
 ## 6. AI-assisted features and accuracy
 
-Occudule may use automated and machine-assisted methods to identify events, tasks, or related information from email and connected data. These features are assistive only. We do not guarantee complete or error-free extraction. You are responsible for confirming critical dates, obligations, and communications (for example, using links to original messages where available). We are not liable for missed deadlines, incorrect extractions, or undetected items to the extent permitted by law.
+Occudule may use automated and machine-assisted methods to identify events, tasks, or related information from email and connected data, to summarize an uploaded school report, and to reply in Journey chat. These features are assistive only. We do not guarantee complete or error-free extraction, summaries, or coaching replies. You are responsible for confirming critical dates, obligations, and communications (for example, using links to original messages where available). We are not liable for missed deadlines, incorrect extractions, or undetected items to the extent permitted by law.
 
 ---
 
@@ -101,7 +102,7 @@ If you enable notifications, your device may receive reminders and product messa
 
 ## 9. Termination
 
-You may delete your account through the app where we offer account deletion. We may suspend or terminate access if you materially breach these Terms, if we must do so to comply with law, or to protect the security or integrity of the service. Provisions that by their nature should survive (including intellectual property, disclaimers, limitations of liability, and governing law) will survive termination.
+You may delete your account in the app under Settings, or request deletion at **https://www.occudule.com/delete-account**. Deleting the Occudule account does not by itself cancel a subscription billed by Apple or Google. We may suspend or terminate access if you materially breach these Terms, if we must do so to comply with law, or to protect the security or integrity of the service. Provisions that by their nature should survive (including intellectual property, disclaimers, limitations of liability, and governing law) will survive termination.
 
 ---
 
