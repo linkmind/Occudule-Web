@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last Updated: July 22, 2026**
+**Last Updated: December 11, 2026**
 
 ---
 
@@ -29,9 +29,10 @@ We collect only the information necessary to provide the service:
 | Data Category | What We Collect |
 |---|---|
 | **Parent Data** | Name, email address, and preferred language |
-| **Child Data** | Name, date of birth, and grade — used only to categorize events and provide filtered views for the parent |
-| **Institutional Data** | School names and **email domains and address allowlists** you enter in each child’s profile settings. These values are used to decide which incoming messages may warrant your attention. Where we support it, matching may include **subdomains** of a domain you specify (for example, mail from a subdomain of a school domain you entered). |
-| **Subscriptions (in-app)** | In-app subscriptions are paid **only** through the **Apple App Store** or **Google Play**. Apple or Google process those payments. We do **not** receive your full payment card number for those purchases. We receive subscription status, product identifiers, renewal events, and related metadata through **RevenueCat** in combination with Apple’s and Google’s platform APIs. RevenueCat does not replace the store as your payment processor. **We do not use Stripe (or similar card processors) to charge you for in-app subscriptions in Occudule;** those purchases are completed only with Apple or Google through their respective stores. |
+| **Child Data** | Name, date of birth, grade, and the journey records, notes, and photos a parent or a child sign-in adds for that child |
+| **Institutional Data** | School names, teacher names, and **email domains and address allowlists** you enter in each child’s profile settings. These values are used to decide which incoming messages may warrant your attention. Where we support it, matching may include **subdomains** of a domain you specify (for example, mail from a subdomain of a school domain you entered). |
+| **Photos and documents** | Photos you choose for a Moment, Progress entry, or Showcase, and files you upload such as a school report, including text we extract from those files |
+| **Subscriptions and storage packs** | In-app subscriptions and extra photo-storage packs are paid **only** through the **Apple App Store** or **Google Play**. Apple or Google process those payments. We do **not** receive your full payment card number for those purchases. We receive subscription and purchase status, product identifiers, renewal events, and related metadata through **RevenueCat** in combination with Apple’s and Google’s platform APIs. RevenueCat does not replace the store as your payment processor. **We do not use Stripe (or similar card processors) to charge you for these in-app purchases;** they are completed only with Apple or Google through their respective stores. |
 
 ### Connected email accounts (Gmail and Outlook)
 
@@ -54,6 +55,16 @@ We collect only the information necessary to provide the service:
 | **Forwarded email** | The **content** of messages you forward to your Occudule address, plus headers needed to process them and to verify they match your configured sync email where we apply that check |
 | **Connected account (Gmail / Outlook)** | Per the permissions you authorize at connection time, which may include message content for **sync** features as described in the app |
 
+### Family group and child sign-in
+
+- If you invite another adult into your family group, that person can see the shared children, events, to-dos, and related records the app shows to family members. The group owner’s subscription applies to the family.
+- A parent or guardian may create a **child sign-in** linked to one child. That sign-in can add Moment, Progress, and Showcase records, including photos, for that child, and can use the other features the app shows for a child sign-in. The parent or guardian who creates the sign-in is responsible for it. A child cannot register an independent Occudule account.
+
+### Journey chat and school documents
+
+- If you use Journey chat, or if the app sends an evening reminder about a child’s recent activity, we process the messages and the related journey or school records needed to write that reply or reminder.
+- If you upload a school report or similar document, we store the file and may create a summary of it.
+
 We also collect **device type**, **OS and app version**, **language**, **time zone**, and similar technical data needed to run and secure the service; **push notification tokens** if you enable notifications; and, if you opt in under Settings, **crash and stability diagnostics** processed by **Google Firebase Crashlytics** (see the in-app "Crash reporting" screen for details and how to withdraw consent).
 
 ### In-app live chat (Zoho SalesIQ)
@@ -68,7 +79,7 @@ If you paste or describe information about children in chat, you do so at your o
 
 We use the information we collect for the following purposes:
 
-- **AI extraction:** To summarize school-related emails and help create calendar events (including from mail you **forward** into Occudule or from **connected** mailboxes, as described in the app). Where the app requires it, we ask you to **confirm** before a new event is added. These AI features are provided through **OpenAI’s API** (for example, classification, extraction, summarization, translation, and optional draft replies). We send only the email content and related fields needed for that in-product processing. We do **not** use your data—or allow it to be used—to create, train, or improve foundational or generalized AI/ML models. Under OpenAI’s API terms, API inputs and outputs are not used by OpenAI to train or improve their models by default, and we do not opt in to any OpenAI data-sharing or training programs.
+- **AI features:** To summarize school-related emails, help create calendar events, summarize an uploaded school report, and reply in Journey chat (including an evening reminder). Where the app requires it, we ask you to **confirm** before a new event is added. These AI features are provided through **OpenAI’s API** (for example, classification, extraction, summarization, translation, coaching replies, and optional draft replies). We send only the content and related fields needed for that in-product processing. We do **not** use your data—or allow it to be used—to create, train, or improve foundational or generalized AI/ML models. Under OpenAI’s API terms, API inputs and outputs are not used by OpenAI to train or improve their models by default, and we do not opt in to any OpenAI data-sharing or training programs.
 - **Event management:** To detect scheduling conflicts between your children's activities.
 - **Notifications & alerts:** To send reminders and notifications about upcoming school deadlines and events.
 - **Rule matching:** To compare incoming mail (including forwarded mail and synced mail, depending on the feature) against domains and allowlists **you** entered in child profile settings.
@@ -114,11 +125,11 @@ Outvblue is based in **Ontario, Canada**. We may process and store information i
 
 ## 7. Children's privacy (COPPA / GDPR-K–oriented practices)
 
-This app is intended for use by **parents and guardians** — not by children under the age of 13 on their own behalf.
+This app is intended for use by **parents and guardians** — not as an independent product for children.
 
-- We do **not** knowingly collect data directly from children without appropriate parental authorization.
-- All child data is entered by the parent or guardian account holder.
-- Parents and guardians may **view**, **edit**, or **delete** child profiles and may **delete their entire account** via the app where those features are offered.
+- We do **not** knowingly collect data directly from children except through a **child sign-in** that a parent or guardian created, or information a parent or guardian entered.
+- A child sign-in can add journey records and photos for the linked child, as described above. The parent or guardian remains responsible for that sign-in and for the information it submits.
+- Parents and guardians may **view**, **edit**, or **delete** child profiles and may **delete their entire account** in the app (Settings → Delete account) or by using [https://www.occudule.com/delete-account](https://www.occudule.com/delete-account).
 
 If you believe we have inadvertently collected information from a child under 13 without proper consent, contact us at **support@occudule.com** and we will take steps to delete the information.
 
@@ -134,7 +145,7 @@ If you are in the **EEA**, **UK**, or **Switzerland**, you may lodge a complaint
 
 **California residents** may have additional rights under the CCPA/CPRA. We do not "sell" or "share" personal information as those terms are defined under the CPRA for targeted advertising.
 
-To exercise rights, contact **support@occudule.com**.
+To exercise rights, contact **support@occudule.com**. To delete an account, use Settings in the app or [https://www.occudule.com/delete-account](https://www.occudule.com/delete-account).
 
 ---
 
