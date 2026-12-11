@@ -34,6 +34,7 @@ const footerColumns: { label: string; links: FooterLink[] }[] = [
     links: [
       { href: "/privacy", label: "Privacy" },
       { href: "/terms", label: "Terms" },
+      { href: "/delete-account", label: "Delete account" },
     ],
   },
 ];

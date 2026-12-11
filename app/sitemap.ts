@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/articles",
     "/privacy",
     "/terms",
+    "/delete-account",
   ];
 
   const docs = getAllDocs().map((doc) => ({
