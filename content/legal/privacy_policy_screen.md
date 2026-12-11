@@ -29,7 +29,7 @@ We collect only the information necessary to provide the service:
 | Data Category | What We Collect |
 |---|---|
 | **Parent Data** | Name, email address, and preferred language |
-| **Child Data** | Name, date of birth, grade, and the journey records, notes, and photos a parent or a child sign-in adds for that child |
+| **Child Data** | Name, grade, the date that grade started, and the journey records, notes, and photos a parent or a child sign-in adds for that child |
 | **Institutional Data** | School names, teacher names, and **email domains and address allowlists** you enter in each child’s profile settings. These values are used to decide which incoming messages may warrant your attention. Where we support it, matching may include **subdomains** of a domain you specify (for example, mail from a subdomain of a school domain you entered). |
 | **Photos and documents** | Photos you choose for a Moment, Progress entry, or Showcase, and files you upload such as a school report, including text we extract from those files |
 | **Subscriptions and storage packs** | In-app subscriptions and extra photo-storage packs are paid **only** through the **Apple App Store** or **Google Play**. Apple or Google process those payments. We do **not** receive your full payment card number for those purchases. We receive subscription and purchase status, product identifiers, renewal events, and related metadata through **RevenueCat** in combination with Apple’s and Google’s platform APIs. RevenueCat does not replace the store as your payment processor. **We do not use Stripe (or similar card processors) to charge you for these in-app purchases;** they are completed only with Apple or Google through their respective stores. |
