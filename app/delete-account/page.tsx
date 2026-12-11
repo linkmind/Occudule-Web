@@ -20,7 +20,7 @@ const steps = [
 
 const deleted = [
   "Your Occudule account, name, and email address",
-  "Child profiles on that account, including names, dates of birth, and grades",
+  "Child profiles on that account, including names, grades, and grade start dates",
   "School emails stored in Occudule, events, to-dos, and journey records",
   "Photos you added in the app",
   "Connected Google or Microsoft access used for mail, calendar, or contacts",
