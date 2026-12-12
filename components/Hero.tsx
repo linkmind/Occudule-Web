@@ -40,19 +40,16 @@ export function Hero() {
       />
 
       <div className="relative mx-auto max-w-content px-gutter pb-16 pt-section md:pb-20 md:pt-24">
-        <p className="mb-4 text-center text-xs font-medium tracking-wide text-white/45">
-          [ OCCUDULE — AI EMAIL FOR BUSY PARENTS ]
+        <p className="mb-4 text-center text-base font-medium tracking-wide text-white/70 md:text-lg">
+          Your child’s progress and story vault
         </p>
         <h1
           id="hero-heading"
-          className="text-gradient mx-auto max-w-4xl text-center text-4xl font-semibold tracking-tight md:text-5xl lg:text-6xl xl:text-7xl"
+          className="text-gradient mx-auto max-w-5xl text-center text-3xl font-semibold tracking-tight md:text-4xl lg:text-5xl"
         >
-          Your inbox, handled—so you can be present at home and work.
+          Occudule helps you identify, decode, and record the soft skills and traits hidden in
+          child’s everyday moments.
         </h1>
-        <p className="mx-auto mt-6 max-w-2xl text-center text-base leading-relaxed text-white/60 md:text-lg">
-          Occudule uses AI to cut the time you spent on email and manual tasks without dropping
-          the ball on what matters for your family.
-        </p>
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-5">
           <CtaButton href="/download" size="lg">
             Download App
