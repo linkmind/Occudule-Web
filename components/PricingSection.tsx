@@ -16,16 +16,17 @@ type FeatureRow = {
 };
 
 const featureRows: FeatureRow[] = [
-  { label: "AI-extracted to-dos", free: "check", premium: "check", diamond: "check" },
+  { label: "AI Coach", free: "check", premium: "check", diamond: "check" },
   { label: "Family Group", free: "check", premium: "check", diamond: "check" },
   { label: "# of email processing", free: "8", premium: "Unlimited", diamond: "Unlimited" },
   { label: "# of child Account", free: "1", premium: "2", diamond: "4" },
   { label: "# of school per child", free: "1", premium: "1", diamond: "1" },
   { label: "Sender whitelist email", free: "3", premium: "10", diamond: "Unlimited" },
-  { label: "Time conflict detection", free: "none", premium: "check", diamond: "check" },
+  { label: "360-degree feedback", free: "check", premium: "check", diamond: "check" },
   { label: "Calendar Integration", free: "none", premium: "check", diamond: "check" },
   { label: "# of institution per child", free: "none", premium: "3", diamond: "6" },
-  { label: "AI-drafted email reply", free: "none", premium: "none", diamond: "check" },
+  { label: "Moment/Progress/Showcase", free: "check", premium: "check", diamond: "check" },
+  { label: "Storage", free: "5 GB", premium: "10 GB", diamond: "30 GB" },
 ];
 
 const planPricing = {
