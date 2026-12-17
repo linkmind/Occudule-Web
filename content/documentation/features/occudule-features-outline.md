@@ -1,47 +1,63 @@
 ---
 title: Occudule Features Outline
-description: See how Occudule filters school email, extracts events and to-dos, detects schedule conflicts, and keeps every child’s activities in one place.
+description: Occudule turns school email into events, info, and to-dos, then records competencies, feedback, and a school application essay in one family vault.
 order: 1
 ---
 
-The Occudule App is a comprehensive tool designed specifically to facilitate family management in educational contexts. Here’s an in-depth look at its features:
+Occudule is built for busy parents. It turns school and activity email into a family schedule, then keeps a record of the strengths those everyday moments show.
 
 ## Email Filtering and AI Analysis
 
-Occudule's advanced AI technology automatically scans incoming school emails and extracts critical information. This feature saves parents time by highlighting the essentials such as the child involved, school, event details, and whether a reply is needed.
+Occudule reads school and activity email and pulls out the child, the school, dates, places, and whether a reply is needed. You confirm the result before it becomes a saved card. See [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
 
-## Email Processing (Gmail and Outlook)
+## Email Processing (Gmail and Microsoft)
 
-Connect your Gmail or Outlook accounts with ease. The integration allows Occudule to process emails automatically, extracting pertinent details and ensuring that nothing important slips through the cracks. For the confirmation flow in the app, see [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
+Microsoft accounts (Outlook, Live, MSN, and Hotmail) can be connected for school mail. Gmail users forward the messages they want Occudule to handle to a unique address. Both paths are in the processing guide above. If you signed in with Apple, connect a Gmail or Microsoft mailbox separately: [how to connect email after Sign in with Apple](/documentation/how-tos/how-to-connect-email-after-sign-in-with-apple).
 
 ## Attachment Analysis
 
-Not all valuable information is contained within the body of an email. Occudule reads attachments too, pulling out events and to-do details to ensure a comprehensive overview.
+Occudule can read files that arrive with a school email, so a date or task in an attachment is not left behind in the message.
+
+## Events, Info, and To-dos
+
+Confirmed mail becomes an **Event** (a time-sensitive schedule), an **Info** card (reference material), or a to-do. Events and info cards live on the Calendar tab. To-dos have their own tab. The screen map is in [a walk through the Occudule app](/documentation/features/a-walk-through-the-occudule-app).
 
 ## Calendar Integration
 
-Available for Premium Plus subscribers, this feature syncs events and activities directly with your Google or Outlook Calendar, ensuring your family stays coordinated and on schedule without needing manual updates.
+On **Premium** and **Diamond**, connect Google Calendar or Outlook Calendar from User Profile so Occudule can work with the calendar you already use.
 
-## Conflict Detection
+## Journey: Moments, Progress, and Showcases
 
-Also available for Premium Plus, conflict detection keeps track of multiple schedules, alerting parents to potential clashes among siblings or other activities within their primary calendars.
+Journey is the record of a child’s growth. Log a **Moment**, a **Progress** entry with decoded competencies, or a **Showcase** from an event, info card, or to-do. Follow [how to capture a Moment, Progress entry, or Showcase](/documentation/how-tos/how-to-capture-a-moment-progress-or-showcase) and [how Journey is organized](/documentation/how-tos/how-journey-is-organized).
 
-## Child and School Accounts Management
+## AI Coach
 
-Whether you have one child or several, Occudule supports the management of multiple child accounts. Each child can have designated school accounts, simplifying the integration of various educational informatics.
+**Chat with Occudule about your child’s journey** answers from that child’s saved Moments, Progress entries, and Showcases. There is no search bar on Journey. The chat is how Occudule looks up those records. See [how the AI coach works](/documentation/how-tos/how-the-ai-coach-works).
+
+## 360-degree Feedback
+
+Invite a coach, instructor, or teammate, add your own view, and combine that with your child’s self-assessment. Occudule saves a Johari window until you save a new one. See [how to gather 360-degree feedback](/documentation/how-tos/how-to-gather-360-degree-feedback).
+
+## School Reports and Application Essays
+
+Upload a report card from Family Profile. It appears on the Journey timeline and uses the same storage as photos. See [how to upload a school report](/documentation/how-tos/how-to-upload-a-school-report).
+
+From Journey, draft one English application essay in the child’s voice. See [how to draft a school application essay](/documentation/how-tos/how-to-draft-a-school-application-essay).
+
+## Family Group and Child Sign-in
+
+Invite another adult, or a child sign-in linked to one child profile. A child can add Moments, Progress, and Showcases for their own profile. Report uploads and storage purchases stay with an adult. See [how child sign-in works](/documentation/how-tos/how-child-sign-in-works) and [how to invite others to your family group](/documentation/how-tos/how-to-invite-others-to-family-group).
+
+## Photo and Report Storage
+
+Each plan includes shared family storage for Journey photos and uploaded reports: **5 GB** on Free, **10 GB** on Premium, and **30 GB** on Diamond. Extra 10 GB packs are available. See [how Occudule storage works](/documentation/how-tos/how-occudule-storage-works).
 
 ## Notifications
 
-Stay informed with push notifications that provide timely reminders and alert you to action-required items. With this feature, you’re always in the loop regarding your child’s schooling needs.
+Push notifications and Notification Center cover email confirmations, saved cards, family activity, and an evening Journey nudge when yesterday’s schedule has something worth logging.
 
-## AI-powered To-Dos and Actions
+## Languages
 
-Occudule transforms extracted email information into actionable tasks, providing clarity and organization for busy parents who need every day to run smoothly.
+The app interface is available in English, French, Spanish, Simplified Chinese, and Traditional Chinese. A school application essay is written in English.
 
-## Multi-language Support
-
-Aiming for inclusivity, Occudule offers its interface in several languages including English, French, and Spanish, broadening its accessibility.
-
-The Occudule App is here to help parents streamline their interactions with educational information, providing peace of mind and efficiency.
-
-Ready to get started? Follow [how to create and set up your free Occudule account](/documentation/how-tos/how-to-set-up-your-free-occudule-account), take [a walk through the Occudule app](/documentation/features/a-walk-through-the-occudule-app), or [see how Occudule works](/#how-it-works).
+Ready to start? Follow [how to create and set up your free Occudule account](/documentation/how-tos/how-to-set-up-your-free-occudule-account), or [download the app](/download).
