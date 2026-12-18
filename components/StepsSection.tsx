@@ -1,78 +1,92 @@
-import Image from "next/image";
+import { FamilyHubDemo } from "@/components/FamilyHubDemo";
+import { GmailSetupDemo } from "@/components/GmailSetupDemo";
+import { MicrosoftSetupDemo } from "@/components/MicrosoftSetupDemo";
+import { ProcessingDemo } from "@/components/ProcessingDemo";
+import { RemindersDemo } from "@/components/RemindersDemo";
 import { SectionHeader } from "@/components/SectionHeader";
 
-/**
- * Drop step illustrations into `public/how-it-works/illustrations/`, then set `imageSrc`.
- * Expected files:
- *   step-01-forward.png
- *   step-02-cards.png
- *   step-03-stories.png
- *   step-04-feedback.png
- *   step-05-vault.png
- * Existing demo screenshots in `public/how-it-works/` stay on disk and are not shown here.
- */
+type ContentNode = {
+  title: string;
+  body: string;
+};
+
 type Step = {
   step: string;
   title: string;
-  body: string;
-  imageSrc?: string;
-  imageAlt: string;
+  nodes: ContentNode[];
+  visual: "providers" | "processing" | "execution";
 };
 
 const steps: Step[] = [
   {
     step: "01",
-    title: "Forward your child-related emails.",
-    body: "Works with Gmail and Microsoft accounts (Outlook, Live, MSN, and Hotmail). Save your unique Occudule forwarding address to your contacts and send school or activity emails with a single tap.",
-    imageAlt: "Illustration for forwarding child-related emails",
+    title: "Connect your provider",
+    visual: "providers",
+    nodes: [
+      {
+        title: "Microsoft accounts (Outlook, Live, MSN, Hotmail)",
+        body: "Connect your account securely just once. Occudule will automatically scan and analyze incoming messages.",
+      },
+      {
+        title: "Gmail accounts",
+        body: "Simply add your unique Occudule forwarding address to your contacts and forward your child-related emails with a single tap.",
+      },
+    ],
   },
   {
     step: "02",
-    title: "Review and confirm structured cards.",
-    body: "Occudule strips out email clutter, summarizes key details, and organizes them into clean Events (time-sensitive schedules), Info (reference material), and ready-to-use To-Dos.",
-    imageAlt: "Illustration for reviewing structured event, info, and to-do cards",
+    title: "Intelligent processing & analysis",
+    visual: "processing",
+    nodes: [
+      {
+        title: "Smart scoring system",
+        body: "Occudule filters through the noise, instantly identifying emails from schools, teams, or academies based on a proprietary smart scoring system.",
+      },
+      {
+        title: "Dual-categorization",
+        body: "Messages are stripped of clutter, summarized, and cleanly organized into two intuitive streams: Events (time-sensitive schedules) and Info (reference material).",
+      },
+      {
+        title: "Actionable data extraction",
+        body: "Key details are analyzed and automatically grouped to generate ready-to-use to-do lists, calendar events, reference info cards, and smart email replies.",
+      },
+    ],
   },
   {
     step: "03",
-    title: "Capture your child’s growth stories.",
-    body: "Occudule scans your calendar and to-do list to spot moments where key competencies shine—sending timely nudges with guided probe questions. Already have a moment in mind? Open any event or to-do to log the story directly in your Journey section.",
-    imageAlt: "Illustration for capturing a child’s growth stories",
-  },
-  {
-    step: "04",
-    title: "Gather 360-degree feedback.",
-    body: "Invite coaches, instructors, or teammates to share their perspective. Occudule combines outside feedback, your observations, and your child’s self-assessment using the Johari Window framework to map hidden strengths and blind spots.",
-    imageAlt: "Illustration for gathering 360-degree feedback",
-  },
-  {
-    step: "05",
-    title: "Put your vault to work whenever you need it.",
-    body: "Turn your child’s accumulated milestones and competency insights into tailored school application essays, interview prep answers, personalized growth advice, and a lasting personal memory hub.",
-    imageAlt: "Illustration for using the vault for essays, interviews, and memories",
+    title: "Automated execution",
+    visual: "execution",
+    nodes: [
+      {
+        title: "Proactive reminders",
+        body: "Receive timely, automated alerts for upcoming events and critical deadlines before they sneak up on you.",
+      },
+      {
+        title: "A centralized family hub",
+        body: "Your entire household's logistics live in one secure, unified space. Say goodbye to scattered apps, manual calendar entries, and messy copy-pasting.",
+      },
+    ],
   },
 ];
 
-function StepIllustration({ imageSrc, imageAlt }: { imageSrc?: string; imageAlt: string }) {
+function ConnectProviderVisual({ nodes }: { nodes: ContentNode[] }) {
+  const [microsoft, gmail] = nodes;
+
   return (
-    <div className="relative min-h-[200px] w-full overflow-hidden bg-[#050d18] sm:min-h-full sm:w-[42%] sm:shrink-0 sm:self-stretch sm:border-l sm:border-white/10">
-      <div
-        className="absolute left-1/2 top-1/2 h-40 w-40 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/20 blur-3xl"
-        aria-hidden
-      />
-      {imageSrc ? (
-        <Image
-          src={imageSrc}
-          alt={imageAlt}
-          fill
-          unoptimized={process.env.NODE_ENV === "development"}
-          className="object-contain p-4"
-          sizes="(max-width: 640px) 100vw, 36vw"
-        />
-      ) : (
-        <div className="relative flex h-full min-h-[200px] w-full items-center justify-center p-6" aria-hidden>
-          <div className="h-full min-h-[160px] w-full rounded-xl border border-dashed border-white/15 bg-white/[0.02]" />
-        </div>
-      )}
+    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6">
+      <MicrosoftSetupDemo layout="full" title={microsoft.title} body={microsoft.body} />
+      <GmailSetupDemo layout="full" title={gmail.title} body={gmail.body} />
+    </div>
+  );
+}
+
+function ExecutionVisual({ nodes }: { nodes: ContentNode[] }) {
+  const [reminders, familyHub] = nodes;
+
+  return (
+    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6">
+      <RemindersDemo layout="full" title={reminders.title} body={reminders.body} />
+      <FamilyHubDemo layout="full" title={familyHub.title} body={familyHub.body} />
     </div>
   );
 }
@@ -89,27 +103,66 @@ export function StepsSection() {
           <div className="mx-auto text-center">
             <SectionHeader
               label="HOW IT WORKS"
-              title="Five simple steps from inbox clutter to future-ready stories."
+              title="From inbox chaos to a calm family hub in three steps"
               titleId="steps-heading"
             />
           </div>
         </div>
 
         <ol className="relative mt-8 space-y-6 md:mt-0 md:space-y-8">
-          {steps.map((step) => (
-            <li key={step.step}>
-              <article className="glass-card flex flex-col overflow-hidden sm:flex-row">
-                <div className="flex flex-1 flex-col justify-center border-b border-white/10 p-6 sm:border-b-0 md:p-8">
-                  <p className="whitespace-nowrap text-xs font-medium tracking-wide text-white/45">
-                    {`[${step.step}]`}
-                  </p>
-                  <h3 className="mt-4 text-xl font-semibold tracking-tight text-white md:text-2xl">
-                    {step.title}
-                  </h3>
-                  <p className="mt-4 text-sm leading-relaxed text-white/55 md:text-base">{step.body}</p>
-                </div>
-                <StepIllustration imageSrc={step.imageSrc} imageAlt={step.imageAlt} />
-              </article>
+          {steps.map((s) => (
+            <li key={s.step}>
+              {s.visual === "providers" ? (
+                <article className="glass-card overflow-hidden">
+                  <div className="p-6 md:p-8">
+                    <p className="whitespace-nowrap text-xs font-medium tracking-wide text-white/45">
+                      {`[${s.step}]`}
+                    </p>
+                    <h3 className="mt-4 text-xl font-semibold tracking-tight text-white md:text-2xl">
+                      {s.title}
+                    </h3>
+                  </div>
+                  <div className="border-t border-white/10 bg-background-card/50 p-6 md:p-8">
+                    <ConnectProviderVisual nodes={s.nodes} />
+                  </div>
+                </article>
+              ) : s.visual === "processing" ? (
+                <article className="glass-card overflow-hidden lg:grid lg:grid-cols-[1fr,auto] lg:items-center lg:gap-0">
+                  <div className="border-b border-white/10 p-6 md:p-8 lg:border-b-0 lg:border-r">
+                    <p className="whitespace-nowrap text-xs font-medium tracking-wide text-white/45">
+                      {`[${s.step}]`}
+                    </p>
+                    <h3 className="mt-4 text-xl font-semibold tracking-tight text-white md:text-2xl">
+                      {s.title}
+                    </h3>
+                    <ul className="mt-5 space-y-4">
+                      {s.nodes.map((node) => (
+                        <li key={node.title}>
+                          <h4 className="text-sm font-semibold text-white/90">{node.title}</h4>
+                          <p className="mt-1.5 text-sm leading-snug text-white/55">{node.body}</p>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="flex justify-center bg-background-card/50 p-4 sm:p-5">
+                    <ProcessingDemo />
+                  </div>
+                </article>
+              ) : (
+                <article className="glass-card overflow-hidden">
+                  <div className="p-6 md:p-8">
+                    <p className="whitespace-nowrap text-xs font-medium tracking-wide text-white/45">
+                      {`[${s.step}]`}
+                    </p>
+                    <h3 className="mt-4 text-xl font-semibold tracking-tight text-white md:text-2xl">
+                      {s.title}
+                    </h3>
+                  </div>
+                  <div className="border-t border-white/10 bg-background-card/50 p-6 md:p-8">
+                    <ExecutionVisual nodes={s.nodes} />
+                  </div>
+                </article>
+              )}
             </li>
           ))}
         </ol>

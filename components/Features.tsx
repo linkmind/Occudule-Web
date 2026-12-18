@@ -5,12 +5,12 @@ import { SectionHeader } from "@/components/SectionHeader";
 /**
  * Drop feature artwork into `public/features/` using these filenames, then set `imageSrc` on each item.
  * Expected files:
- *   feature-auto-email.jpg
- *   feature-family-cowork.jpg
- *   feature-memory-vault.jpg
- *   feature-competency.jpg
- *   feature-ai-coach.jpg
- *   feature-story-writer.jpg
+ *   feature-family-emails.png
+ *   feature-email-analysis.jpg
+ *   feature-task-management.jpg
+ *   feature-family-hub.png
+ *   feature-auto-draft.png
+ *   feature-conflict-detection.png
  */
 type Feature = {
   id: string;
@@ -23,52 +23,52 @@ type Feature = {
 
 const features: Feature[] = [
   {
-    id: "auto-email",
-    imageSrc: "/features/feature-auto-email.jpg",
-    imageAlt: "An envelope splitting into calendar, info, and to-do cards",
-    title: "Auto Email Processing",
+    id: "family-emails",
+    imageSrc: "/features/feature-family-emails.jpg",
+    imageAlt: "Illustration for family email optimization",
+    title: "Optimized specially for family emails",
     description:
-      "Instantly convert scattered school emails into organized event, info, and to-do cards.",
+      "An AI engine configured with specialized workflows to instantly recognize and prioritize child-related emails, school announcements, and youth activities.",
+  },
+  {
+    id: "email-analysis",
+    imageSrc: "/features/feature-email-analysis.jpg",
+    imageAlt: "Illustration for smart email analysis and extraction",
+    title: "Smart email analysis & extraction",
+    description:
+      "Instantly analyzes incoming messages to extract key dates, locations, and action items, cleanly categorizing them so nothing gets lost in the noise.",
+  },
+  {
+    id: "task-management",
+    imageSrc: "/features/feature-task-management.jpg",
+    imageAlt: "Illustration for automated task management and reminders",
+    title: "Automated task management & reminders",
+    description:
+      "Instantly converts incoming emails into structured to-do lists, calendar events, and reference info cards with reminders that keep your household on track.",
   },
   {
     id: "family-hub",
-    imageSrc: "/features/feature-family-cowork.jpg",
-    imageAlt: "Family members connected around a shared home hub",
-    title: "Family Co-Working Hub",
+    imageSrc: "/features/feature-family-hub.png",
+    imageAlt: "Illustration for the family co-working hub",
+    title: "Family co-working hub",
     description:
-      "Keep family members aligned in one shared space to divide tasks and stay involved in every milestone.",
+      "A unified digital workspace that enables parents and family members to collaborate, share the mental load, and coordinate logistics in real time.",
   },
   {
-    id: "memory-vault",
-    imageSrc: "/features/feature-memory-vault.jpg",
-    imageAlt: "An open vault holding a photo, a trophy, and a story",
-    title: "Digital Memory Vault",
+    id: "auto-draft",
+    imageSrc: "/features/feature-auto-draft.png",
+    imageAlt: "Illustration for intelligent auto-draft replies",
+    title: "Intelligent auto-draft replies",
     description:
-      "Capture, organize, and display your child’s milestones, achievements, and stories in one lasting place.",
+      "Saves time with smart, context-aware email responses drafted automatically and ready for you to review and send with a single tap.",
   },
   {
-    id: "competency",
-    imageSrc: "/features/feature-competency.jpg",
-    imageAlt: "A calendar day highlighted with a lightbulb, handshake, and star",
-    title: "Smart Competency Detection",
+    id: "conflict-detection",
+    imageSrc: "/features/feature-conflict-detection.png",
+    imageAlt: "Illustration for smart conflict detection",
+    title: "Smart conflict detection",
     description:
-      "Get timely nudges highlighting moments in your child's calendar where valuable soft skills and traits are taking shape.",
-  },
-  {
-    id: "ai-coach",
-    imageSrc: "/features/feature-ai-coach.jpg",
-    imageAlt: "A parent and child connected through a glowing coach",
-    title: "Interactive AI Coach",
-    description:
-      "A competency-focused AI coach that turns everyday moments into shared learning for you and your child.",
-  },
-  {
-    id: "story-writer",
-    imageSrc: "/features/feature-story-writer.jpg",
-    imageAlt: "Saved progress cards turning into a written draft",
-    title: "Instant Story & Essay Writer",
-    description:
-      "Transform saved progress into ready-to-use drafts for school applications, interview prep, self-reflection, and next-step advice.",
+      "Scans family schedules in real time to instantly detect overlapping activities and time conflicts before they become scheduling nightmares.",
   },
 ];
 
@@ -195,7 +195,7 @@ export function Features() {
         <div className="mx-auto text-center">
           <SectionHeader
             label="CORE FEATURES"
-            title="From daily school emails to lifelong growth."
+            title="Purpose-built modules that turn family email into action"
             titleId="features-heading"
           />
         </div>

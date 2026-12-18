@@ -1,12 +1,12 @@
 ---
 title: A Walk Through the Occudule App
-description: Walk through Occudule Home, Calendar, To-dos, Journey, and Notification Center, including the child picker and Profile menu.
+description: Walk through the Occudule app Home screen, child picker, Profile menu, Event and Info Daily/Weekly/All filters, To-dos, and Notification Center.
 order: 2
 ---
 
 This guide maps the Occudule app from top to bottom: the **Header**, the **Home screen**, and the **Footer** tabs. Use it as a tour after you [create your free account](/documentation/how-tos/how-to-set-up-your-free-occudule-account), or jump to a section from the list below.
 
-For what Occudule extracts from school email, and for Journey, feedback, and essays, see the [Occudule features outline](/documentation/features/occudule-features-outline). To process a message, follow [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
+For what Occudule extracts from school email, see the [Occudule features outline](/documentation/features/occudule-features-outline). To process a message, follow [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
 
 ---
 
@@ -29,18 +29,18 @@ Occudule keeps three areas on every main screen.
 
 **[Home screen](#home-screen)**
 
+- [Today's Events](#todays-events)
 - [Email Received Today](#email-received-today)
-- [Journey Summary as of Today](#journey-summary-as-of-today)
 
 **[Footer](#footer)**
 
 - [Home tab](#home-tab)
-- [Calendar tab](#calendar-tab)
-  - [Daily, Weekly, and All](#daily-weekly-and-all)
-  - [Info cards on Calendar](#info-cards-on-calendar)
+- [Event (Calendar) tab](#event-calendar-tab)
+  - [Daily, Weekly, and All on Event](#daily-weekly-and-all-on-event)
+- [Info tab](#info-tab)
+  - [Daily, Weekly, and All on Info](#daily-weekly-and-all-on-info)
 - [To-dos tab](#to-dos-tab)
   - [Adding a to-do](#adding-a-to-do)
-- [Journey tab](#journey-tab)
 - [Notification center tab](#notification-center-tab)
 
 ---
@@ -59,7 +59,7 @@ The child picker is in the **top-left** corner. It lists every child on your acc
 
 The child picker **All** is whose children you see. On the [Event](#event-calendar-tab) and [Info](#info-tab) tabs, a separate **Daily / Weekly / All** control filters by date. Both can apply at the same time.
 
-Tap the picker, then tap a child's name to see only that child's events, info, to-dos, and Journey summary. A child sign-in does not see this picker. Those screens stay on the linked child. See [how child sign-in works](/documentation/how-tos/how-child-sign-in-works).
+Tap the picker, then tap a child's name to see only that child's events, info, and to-dos.
 
 How many children you can add depends on your plan (one on Free, more on Premium and Diamond). See [how to upgrade your Occudule account](/documentation/how-tos/upgrade-free-to-premium-diamond).
 
@@ -84,7 +84,7 @@ Family group **members** do not manage email sync. They can still connect a cale
 
 - Add or edit each child's name, grade, grade start date, school, and school email domain. Occudule uses those names and domains to recognize school mail.
 - Add other education institutions (clubs, teams, or programs) per child, with their own domains and keywords.
-- Scroll to **Family Group** to invite another adult, or a child sign-in linked to one child profile. Follow [how to invite others to your Occudule family group](/documentation/how-tos/how-to-invite-others-to-family-group) and [how child sign-in works](/documentation/how-tos/how-child-sign-in-works).
+- Scroll to **Family Group** to invite another parent, guardian, or caregiver. Family Group is available on **Premium** or **Diamond**. Follow [how to invite others to your Occudule family group](/documentation/how-tos/how-to-invite-others-to-family-group).
 
 You land on Family Profile during setup. You can return anytime from the Profile menu.
 
@@ -95,7 +95,7 @@ You land on Family Profile during setup. You can return anytime from the Profile
 - Tap **View & Change Plans** to compare monthly and yearly Premium or Diamond.
 - Purchases go through the **App Store**. Occudule does not store your card number.
 
-After an upgrade, reconnect email and calendar if the app asks you to. The full flow is in [how to upgrade your Occudule account](/documentation/how-tos/upgrade-free-to-premium-diamond). Plan limits, including children, email processing, calendar sync, and storage, are summarized in the [Occudule features outline](/documentation/features/occudule-features-outline) and in [how Occudule storage works](/documentation/how-tos/how-occudule-storage-works).
+After an upgrade, reconnect email and calendar if the app asks you to. The full flow is in [how to upgrade your Occudule account](/documentation/how-tos/upgrade-free-to-premium-diamond). Plan limits (children, email processing, conflict detection, calendar sync) are summarized in the [Occudule features outline](/documentation/features/occudule-features-outline).
 
 #### Billing Help
 
@@ -121,7 +121,7 @@ If a purchase does not show in the app, use **Restore** on the Subscription scre
 
 - **Language** — Occudule currently supports English, French, Spanish, Simplified Chinese, and Traditional Chinese
 - **Sync status** — whether email and calendar syncing is active, pending, or failed
-- **Event conflict check range** — how far ahead Occudule looks for overlaps (default 30 days, maximum 60 days)
+- **Event conflict check range** — how far ahead Occudule looks for overlaps (default 30 days, maximum 60 days; conflict detection is a Premium or Diamond plan feature)
 - **Upcoming event notifications** — optional Event Alert 1 and Event Alert 2, from a few minutes up to a week before an event
 - **Time zone** — follows your phone by default; you can override it
 - **Delete Account** — permanently removes your profile, children, and synced data after a confirmation. This is separate from [Log out](#log-out).
@@ -147,25 +147,27 @@ You can also use the website [Contact](/contact) page. Do not send payment card 
 
 ## Home screen
 
-The Home screen (also the [Home tab](#home-tab)) is the first view after setup. It has two sections. Content for a new day starts at midnight. Today’s dated events are on the [Calendar tab](#calendar-tab), not on Home.
+The Home screen (also the [Home tab](#home-tab)) is the first view after setup. It has two sections that both show **today's date** in the heading. Content for a new day starts at midnight.
+
+### Today's Events
+
+**Today's Events** lists activities scheduled for today, earliest to latest.
+
+Each card can include the event name, institution, time, location (when Occudule has one), a short email summary, related to-dos, a link back to the original email, whether a reply is required, and any action link (permission form, school portal, or similar).
+
+A progress bar under the section title shows completed to-dos versus total to-dos for today (red 0–30%, yellow 31–70%, green 71–100%). Each event card has a smaller bar for that event's to-dos. Tap **Show More** for full details, including school/sibling and external calendar conflicts on Premium and Diamond plan.
+
+If nothing is on the calendar for today, Home shows a short empty message.
 
 ### Email Received Today
 
 **Email Received Today** lists school and activity emails Occudule processed today, newest first. Receipt time is used for sorting and is not shown on the card.
 
-Each card can include the event or info name, institution, sender, date, a short summary, related to-dos, whether a reply is required, and any action link (permission form, school portal, or similar). The link back to the original email is hidden for family members. Pull down to refresh. Tap **Show More** for the full record. From that detail you can add a [Moment, Progress entry, or Showcase](/documentation/how-tos/how-to-capture-a-moment-progress-or-showcase).
+Cards use the same detail pattern as Today's Events (name, institution, sender, date, summary, to-dos, reply and action flags). Pull down to refresh and sync with your mailbox. Tap **Show More** for the full record.
 
-If you are caught up, Occudule shows **You're all caught up!** with shortcuts to add a manual event or open Settings. A child sign-in still sees this section and does not see the add-event shortcut.
+If you are caught up, Occudule shows **You're all caught up!** with shortcuts to add a manual event or open Settings.
 
-Microsoft accounts can be connected for school mail. Gmail users forward the messages they want processed. Both paths are in [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
-
-### Journey Summary as of Today
-
-**Journey Summary as of Today** counts published Moments, Progress competencies, and Showcases through today. It is a summary, not the timeline. The timeline is the [Journey tab](#journey-tab).
-
-A menu under the title applies to every child on screen. **Progress** is the default. **Moment** and **Showcase** are the other choices. One selected child shows one block. **All** shows one block per child, with no combined total. A child sign-in sees one block, for the linked child.
-
-How the counts work is in [how Journey is organized](/documentation/how-tos/how-journey-is-organized).
+Microsoft inboxes sync automatically after you connect them. Gmail users forward the messages they want processed. Both paths are in [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
 
 ---
 
@@ -173,28 +175,28 @@ How the counts work is in [how Journey is organized](/documentation/how-tos/how-
 
 ## Footer
 
-The footer is the bar along the bottom of every main screen. Five tabs switch the main view: **Home**, **Calendar**, **To-dos**, **Journey**, and **Notification**. The [Header](#header) stays visible so an adult can still filter by child or open Profile.
+The footer is the bar along the bottom of every main screen. Five tabs switch the main view. The [Header](#header) stays visible so you can still filter by child or open Profile.
 
 ### Home tab
 
-The **Home** tab opens the [Home screen](#home-screen): [Email Received Today](#email-received-today) and [Journey Summary as of Today](#journey-summary-as-of-today).
+The **Home** tab opens the [Home screen](#home-screen): [Today's Events](#todays-events) and [Email Received Today](#email-received-today). Use it as the daily snapshot of what is happening and what arrived today.
 
-### Calendar tab
+### Event (Calendar) tab
 
-The **Calendar** tab is the schedule of school events and the list of saved **Info** cards. At the top, **Daily**, **Weekly**, and **All** choose the date range. The tab opens in **Daily**. Weeks start on **Sunday**.
+The **Event** (Calendar) tab is your in-app schedule of school events. At the top, **Daily**, **Weekly**, and **All** choose the date range. The tab opens in **Daily**. Weeks start on **Sunday**.
 
-#### Daily, Weekly, and All
+#### Daily, Weekly, and All on Event
 
 These date filters are not the same as **All** in the [child picker](#child-picker-menu). Use both together: one for whose kids, the other for which dates.
 
 - Tap **Daily** to see one day. Occudule also jumps to **today**.
 - Tap **Weekly** to see Sunday–Saturday. It keeps the week you are already viewing.
-- Tap **All** for items from that week through the next four months. It also keeps the week you are viewing.
+- Tap **All** for events from that week through the next four months. It also keeps the week you are viewing.
 - Tap the **month and year** to open a monthly picker, then tap a date.
 - Tap **Today** to jump to today without changing Daily, Weekly, or All.
 - Use the week arrows to move the Sunday–Saturday strip. In Daily, tap a day on the strip to select it. In Weekly and All, the strip is dimmed.
 
-What you see for events:
+What you see:
 
 - **Daily** — events for the selected day, listed by time. Cards omit the date.
 - **Weekly** — seven day sections. Today's date is highlighted. Days with no events show **No events**.
@@ -202,23 +204,27 @@ What you see for events:
 
 A readiness bar under the strip shows completed to-dos versus total for the dates on screen (**Daily Readiness**, **Weekly Readiness**, or **All Readiness**; red 0–30%, yellow 31–70%, green 71–100%). Tap **View To-dos** to open the [To-dos tab](#to-dos-tab).
 
-Each event card shows the name, institution, time, location, summary, to-dos, email link, reply and action flags, and **Show More**. Tap **+** to add an event by hand when something never arrived by email. In Daily, the new event is dated for the day you selected; in Weekly and All it defaults to today. Open an event to log a Journey card on it.
+A small red dot on a date means at least one event that day has a time conflict (another Occudule event and/or your connected calendar). Open the event for the two-line breakdown. Conflict detection and calendar sync are Premium and Diamond.
 
-Calendar sync with Google Calendar or Outlook Calendar is available on **Premium** and **Diamond**, from [User Profile](#user-profile).
+Each event card matches Home: name, institution, time, location, summary, to-dos, email link, reply and action flags, and **Show More**. Tap **+** to add an event by hand when something never arrived by email. In Daily, the new event is dated for the day you selected; in Weekly and All it defaults to today.
 
-#### Info cards on Calendar
+### Info tab
 
-**Info** cards are reference material from emails Occudule classified as **Info**: policies, supply lists, and other details that are not a dated event. They are listed on this Calendar tab. There is no separate Info tab.
+The **Info** tab holds **reference material** you saved from emails Occudule classified as **Info** — policies, supply lists, and other details that are not a dated event.
 
-When a message is informational rather than a scheduled activity, confirmation asks you to treat it as **Info**. Choosing **Yes, process** saves an info card. The Event versus Info choice is explained in [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
+When a message is informational rather than a scheduled activity, confirmation asks you to treat it as **Info**. Choosing **Yes, process** saves it here instead of on the calendar. The Event versus Info choice is explained in [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
 
-Info filters use **when the email was received**:
+#### Daily, Weekly, and All on Info
+
+At the top, **Daily**, **Weekly**, and **All** work like the Event tab, but they filter by **when the email was received**, not an event date. The tab opens in **Daily**.
 
 - **Daily** — Info received that day, newest first.
 - **Weekly** — one list for the whole week (not grouped by day).
 - **All** — grouped by received date, from the week you are viewing through the next four months. If nothing falls in that window, Occudule shows **No info emails from this week onward.**
 
-Info is saved from email confirmation. Open a card to add a Journey entry about it.
+A readiness bar under the strip shows completed to-dos versus total for the Info items on screen. Tap **View To-dos** to open the [To-dos tab](#to-dos-tab).
+
+Use the [child picker](#child-picker-menu) to show info for one child or for **All**. There is no **+** on this tab: Info is saved from email confirmation, not added by hand here.
 
 ### To-dos tab
 
@@ -243,14 +249,6 @@ On Premium or Diamond family groups, you can also assign either type to someone.
 
 When someone in your [Family Group](/documentation/how-tos/how-to-invite-others-to-family-group) assigns you a to-do, you also get a notification. **See details** on that notification opens this tab with the item highlighted.
 
-### Journey tab
-
-The **Journey** tab is one child’s development history. Select a child in the header. **All** does not open a combined timeline.
-
-A menu lists the current school, each current club or other institution, and **Others**. Dates run down the left. Tap a card to open it. The mascot under the title opens personal growth analysis, a school application essay, or a chat about this child’s journey. There is no search bar on this screen.
-
-The full map is in [how Journey is organized](/documentation/how-tos/how-journey-is-organized).
-
 ### Notification center tab
 
 The **Notification center** tab is the in-app inbox for confirmations and updates.
@@ -262,7 +260,6 @@ Typical types include:
 - **Event confirmation** and **Info confirmation** — review a detected school email, confirm Event or Info, then **Yes, process** or **No, discard**
 - **New event** / **New info** — something was saved
 - **Family member joined** and **To-do assigned** — household activity
-- A Journey nudge, when yesterday’s schedule has something worth logging
 
 Tap an unread item to open the confirmation or detail screen. The same confirmations open from a phone push notification. Long-press to select one or more rows and mark them read or unread, or delete them. Tap the magnifying glass (or the pinned search bar after you scroll) to search notifications.
 
@@ -270,4 +267,4 @@ If a Gmail forward is missing, open this tab and tap **refresh**. The full confi
 
 ---
 
-Need a feature list instead of a screen map? See the [Occudule features outline](/documentation/features/occudule-features-outline). To log growth from a card you already saved, start with [how to capture a Moment, Progress entry, or Showcase](/documentation/how-tos/how-to-capture-a-moment-progress-or-showcase). Ready to install or come back to setup? [Download the app](/download), or start with [how to create and set up your free Occudule account](/documentation/how-tos/how-to-set-up-your-free-occudule-account).
+Need a feature list instead of a screen map? See the [Occudule features outline](/documentation/features/occudule-features-outline). Ready to install or come back to setup? [Download the app](/download), or start with [how to create and set up your free Occudule account](/documentation/how-tos/how-to-set-up-your-free-occudule-account).
