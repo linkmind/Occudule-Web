@@ -1,15 +1,17 @@
 import Image from "next/image";
+import type { ReactNode } from "react";
+import { GmailSetupDemo } from "@/components/GmailSetupDemo";
+import { ProcessingDemo } from "@/components/ProcessingDemo";
 import { SectionHeader } from "@/components/SectionHeader";
 
 /**
  * Drop step illustrations into `public/how-it-works/illustrations/`, then set `imageSrc`.
  * Expected files:
- *   step-01-forward.png
- *   step-02-cards.png
  *   step-03-stories.png
  *   step-04-feedback.png
  *   step-05-vault.png
- * Existing demo screenshots in `public/how-it-works/` stay on disk and are not shown here.
+ * Step 01 shows the Gmail demo carousel from `public/how-it-works/gmail-demo/`.
+ * Step 02 shows the processing demo carousel from `public/how-it-works/intelligent-processing/`.
  */
 type Step = {
   step: string;
@@ -51,6 +53,18 @@ const steps: Step[] = [
     imageAlt: "Illustration for using the vault for essays, interviews, and memories",
   },
 ];
+
+function StepDemoPanel({ children }: { children: ReactNode }) {
+  return (
+    <div className="relative flex min-h-[280px] w-full items-center justify-center overflow-hidden bg-[#050d18] px-4 py-6 sm:w-[42%] sm:shrink-0 sm:self-stretch sm:border-l sm:border-white/10">
+      <div
+        className="absolute left-1/2 top-1/2 h-40 w-40 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/20 blur-3xl"
+        aria-hidden
+      />
+      <div className="relative">{children}</div>
+    </div>
+  );
+}
 
 function StepIllustration({ imageSrc, imageAlt }: { imageSrc?: string; imageAlt: string }) {
   return (
@@ -108,7 +122,17 @@ export function StepsSection() {
                   </h3>
                   <p className="mt-4 text-sm leading-relaxed text-white/55 md:text-base">{step.body}</p>
                 </div>
-                <StepIllustration imageSrc={step.imageSrc} imageAlt={step.imageAlt} />
+                {step.step === "01" ? (
+                  <StepDemoPanel>
+                    <GmailSetupDemo previewOnly />
+                  </StepDemoPanel>
+                ) : step.step === "02" ? (
+                  <StepDemoPanel>
+                    <ProcessingDemo previewOnly />
+                  </StepDemoPanel>
+                ) : (
+                  <StepIllustration imageSrc={step.imageSrc} imageAlt={step.imageAlt} />
+                )}
               </article>
             </li>
           ))}
