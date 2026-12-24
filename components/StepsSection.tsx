@@ -1,25 +1,22 @@
-import Image from "next/image";
 import type { ReactNode } from "react";
+import { FeedbackDemo } from "@/components/FeedbackDemo";
 import { GmailSetupDemo } from "@/components/GmailSetupDemo";
 import { GrowthStoriesDemo } from "@/components/GrowthStoriesDemo";
 import { ProcessingDemo } from "@/components/ProcessingDemo";
 import { SectionHeader } from "@/components/SectionHeader";
+import { VaultDemo } from "@/components/VaultDemo";
 
 /**
- * Drop step illustrations into `public/how-it-works/illustrations/`, then set `imageSrc`.
- * Expected files:
- *   step-04-feedback.png
- *   step-05-vault.png
  * Step 01 shows the Gmail demo carousel from `public/how-it-works/gmail-demo/`.
  * Step 02 shows the processing demo carousel from `public/how-it-works/intelligent-processing/`.
  * Step 03 shows the growth stories demo carousel from `public/how-it-works/capture_your_child_growth_stories/`.
+ * Step 04 shows the feedback demo carousel from `public/how-it-works/gather_360-degreee_feedback/`.
+ * Step 05 shows the vault demo carousel from `public/how-it-works/put_your_vault_to_work/`.
  */
 type Step = {
   step: string;
   title: string;
   body: string;
-  imageSrc?: string;
-  imageAlt: string;
 };
 
 const steps: Step[] = [
@@ -27,31 +24,26 @@ const steps: Step[] = [
     step: "01",
     title: "Forward your child-related emails.",
     body: "Works with Gmail and Microsoft accounts (Outlook, Live, MSN, and Hotmail). Save your unique Occudule forwarding address to your contacts and send school or activity emails with a single tap.",
-    imageAlt: "Illustration for forwarding child-related emails",
   },
   {
     step: "02",
     title: "Review and confirm structured cards.",
     body: "Occudule strips out email clutter, summarizes key details, and organizes them into clean Events (time-sensitive schedules), Info (reference material), and ready-to-use To-Dos.",
-    imageAlt: "Illustration for reviewing structured event, info, and to-do cards",
   },
   {
     step: "03",
     title: "Capture your child’s growth stories.",
     body: "Occudule scans your calendar and to-do list to spot moments where key competencies shine—sending timely nudges with guided probe questions.\nAlready have a moment in mind? Open any event or to-do to log the story directly in your Journey section.",
-    imageAlt: "Illustration for capturing a child’s growth stories",
   },
   {
     step: "04",
     title: "Gather 360-degree feedback.",
     body: "Invite coaches, instructors, or teammates to share their perspective. Occudule combines outside feedback, your observations, and your child’s self-assessment using the Johari Window framework to map hidden strengths and blind spots.",
-    imageAlt: "Illustration for gathering 360-degree feedback",
   },
   {
     step: "05",
     title: "Put your vault to work whenever you need it.",
     body: "Turn your child’s accumulated milestones and competency insights into tailored school application essays, interview prep answers, personalized growth advice, and a lasting personal memory hub.",
-    imageAlt: "Illustration for using the vault for essays, interviews, and memories",
   },
 ];
 
@@ -63,31 +55,6 @@ function StepDemoPanel({ children }: { children: ReactNode }) {
         aria-hidden
       />
       <div className="relative">{children}</div>
-    </div>
-  );
-}
-
-function StepIllustration({ imageSrc, imageAlt }: { imageSrc?: string; imageAlt: string }) {
-  return (
-    <div className="relative min-h-[200px] w-full overflow-hidden bg-[#050d18] sm:min-h-full sm:w-[42%] sm:shrink-0 sm:self-stretch sm:border-l sm:border-white/10">
-      <div
-        className="absolute left-1/2 top-1/2 h-40 w-40 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/20 blur-3xl"
-        aria-hidden
-      />
-      {imageSrc ? (
-        <Image
-          src={imageSrc}
-          alt={imageAlt}
-          fill
-          unoptimized={process.env.NODE_ENV === "development"}
-          className="object-contain p-4"
-          sizes="(max-width: 640px) 100vw, 36vw"
-        />
-      ) : (
-        <div className="relative flex h-full min-h-[200px] w-full items-center justify-center p-6" aria-hidden>
-          <div className="h-full min-h-[160px] w-full rounded-xl border border-dashed border-white/15 bg-white/[0.02]" />
-        </div>
-      )}
     </div>
   );
 }
@@ -137,8 +104,14 @@ export function StepsSection() {
                   <StepDemoPanel>
                     <GrowthStoriesDemo previewOnly />
                   </StepDemoPanel>
+                ) : step.step === "04" ? (
+                  <StepDemoPanel>
+                    <FeedbackDemo previewOnly />
+                  </StepDemoPanel>
                 ) : (
-                  <StepIllustration imageSrc={step.imageSrc} imageAlt={step.imageAlt} />
+                  <StepDemoPanel>
+                    <VaultDemo previewOnly />
+                  </StepDemoPanel>
                 )}
               </article>
             </li>
