@@ -10,8 +10,6 @@ export type DemoImage = {
 };
 
 const AUTO_ADVANCE_MS = 4500;
-const DEMO_IMAGE_WIDTH = 1080;
-const DEMO_IMAGE_HEIGHT = 1920;
 
 function ChevronIcon({ direction }: { direction: "left" | "right" }) {
   return (
@@ -230,7 +228,7 @@ export function PhoneDemoCarousel({
                 onClick={close}
               />
 
-              <div className="relative z-10 w-full max-w-[min(360px,calc(100vw-2rem))]">
+              <div className="relative z-10 flex max-h-[calc(100dvh-2rem)] w-full max-w-[min(360px,calc(100vw-2rem))] flex-col">
                 <button
                   type="button"
                   onClick={close}
@@ -244,9 +242,9 @@ export function PhoneDemoCarousel({
                   role="dialog"
                   aria-modal="true"
                   aria-labelledby={titleId}
-                  className="overflow-hidden rounded-2xl border border-white/15 bg-background-card shadow-[0_24px_80px_rgba(0,0,0,0.65)]"
+                  className="flex max-h-[calc(100dvh-2rem)] flex-col overflow-hidden rounded-2xl border border-white/15 bg-background-card shadow-[0_24px_80px_rgba(0,0,0,0.65)]"
                 >
-                  <div className="border-b border-white/10 px-5 py-4">
+                  <div className="shrink-0 border-b border-white/10 px-5 py-4">
                     {dialogLabel ? (
                       <p className="text-xs font-medium tracking-wide text-accent">{dialogLabel}</p>
                     ) : null}
@@ -261,15 +259,14 @@ export function PhoneDemoCarousel({
                     </p>
                   </div>
 
-                  <div className="relative px-10 py-4 sm:px-12">
-                    <div className="max-h-[58dvh] overflow-y-auto">
+                  <div className="relative flex min-h-0 flex-1 items-center justify-center px-10 py-4 sm:px-12">
+                    <div className="relative aspect-[9/16] h-[min(462px,calc(100dvh-13.5rem))] max-h-full w-auto max-w-[min(260px,100%)]">
                       <Image
                         key={images[index].src}
                         src={images[index].src}
                         alt={images[index].alt}
-                        width={DEMO_IMAGE_WIDTH}
-                        height={DEMO_IMAGE_HEIGHT}
-                        className="mx-auto h-auto w-full max-w-[260px] object-contain"
+                        fill
+                        className="object-contain object-center"
                         sizes="260px"
                         priority
                       />
@@ -293,7 +290,7 @@ export function PhoneDemoCarousel({
                     </button>
                   </div>
 
-                  <div className="flex items-center justify-center gap-2 border-t border-white/10 px-5 py-3">
+                  <div className="flex shrink-0 items-center justify-center gap-2 border-t border-white/10 px-5 py-3">
                     {images.map((image, dotIndex) => (
                       <button
                         key={image.src}
