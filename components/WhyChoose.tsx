@@ -3,23 +3,23 @@ import { SectionHeader } from "@/components/SectionHeader";
 const pillars = [
   {
     label: "ONE HUB",
-    title: "Everything in one centralized space",
-    body: "Replaces the chaos of scattered apps by handling your entire workflow in one cohesive experience.",
+    title: "Everything in one place, effortlessly searchable.",
+    body: "Occudule turns scattered school and activity emails into organized schedules, key info, and to-dos—giving you one central hub to track milestones, capture progress, and showcase your child’s growth with a competency focused AI agent’s help.",
   },
   {
     label: "PRIVACY FIRST",
-    title: "Built with a privacy-first mindset",
-    body: "Keeps your data safe by extracting only essential logistics instead of storing your full history.",
+    title: "Your family’s data stays yours.",
+    body: "Built with a privacy-first architecture, Occudule never sells your data or uses it for advertising. Your family’s information is strictly used to power the app—and nothing else without your explicit consent.",
   },
   {
     label: "BY PARENTS",
-    title: "Made by parents, for parents",
-    body: 'Built with deep empathy by parents who lived the chaos, designed to eliminate your mental burden.',
+    title: "Made by parents, for parents.",
+    body: "Created with deep empathy by parents raising kids in a rapidly evolving AI era—designed to help your child build lasting, real-world strengths that schools and workplaces value the most.",
   },
   {
     label: "SCHOOL READY",
-    title: "Optimized specially for school & extracurriculars",
-    body: "Purpose-built to effortlessly handle the unique nuances of school schedules and extracurriculars.",
+    title: "Purpose-built for school & extracurriculars.",
+    body: "Tailored to identify your child’s competencies through their daily school activities and extracurriculars backed by established competency frameworks.",
   },
 ];
 
@@ -35,7 +35,7 @@ export function WhyChoose() {
         <div className="mx-auto text-center">
           <SectionHeader
             label="WHY OCCUDULE"
-            title="Built for the way families actually manage email"
+            title="Built for busy parents. Designed for your child’s future."
             titleId="why-heading"
           />
         </div>

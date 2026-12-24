@@ -67,7 +67,7 @@ The suggested type is correct in most cases. If it is not:
 After you confirm the type, two buttons appear at the bottom of the screen:
 
 * **Yes, process** — saves the details shown on the confirmation screen to the matching **Event** or **Info** tab in Occudule.
-* **No, discard** — discards those details. They are not saved to your Event or Info tabs.
+* **No, discard** — discards those details. They are not saved as an Event or an Info card.
 
 Choose **Yes, process** when you want Occudule to keep the schedule or reference information. Choose **No, discard** when the message is not something you need in the app.
 

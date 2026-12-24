@@ -4,11 +4,11 @@ Drop PNG or WebP artwork here, then set `imageSrc` on each feature in `component
 
 | File | Feature |
 |------|---------|
-| `feature-family-emails.jpg` | Optimized specially for family emails |
-| `feature-email-analysis.png` | Smart email analysis & extraction |
-| `feature-task-management.png` | Automated task management & reminders |
-| `feature-family-hub.png` | Family co-working hub |
-| `feature-auto-draft.png` | Intelligent auto-draft replies |
-| `feature-conflict-detection.png` | Smart conflict detection |
+| `feature-auto-email.jpg` | Auto Email Processing |
+| `feature-family-cowork.jpg` | Family Co-Working Hub |
+| `feature-memory-vault.jpg` | Digital Memory Vault |
+| `feature-competency.jpg` | Smart Competency Detection |
+| `feature-ai-coach.jpg` | Interactive AI Coach |
+| `feature-story-writer.jpg` | Instant Story & Essay Writer |
 
 Recommended: wide transparent or dark-background art that fits a **16:10** image area.
