@@ -1,17 +1,18 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
 import { GmailSetupDemo } from "@/components/GmailSetupDemo";
+import { GrowthStoriesDemo } from "@/components/GrowthStoriesDemo";
 import { ProcessingDemo } from "@/components/ProcessingDemo";
 import { SectionHeader } from "@/components/SectionHeader";
 
 /**
  * Drop step illustrations into `public/how-it-works/illustrations/`, then set `imageSrc`.
  * Expected files:
- *   step-03-stories.png
  *   step-04-feedback.png
  *   step-05-vault.png
  * Step 01 shows the Gmail demo carousel from `public/how-it-works/gmail-demo/`.
  * Step 02 shows the processing demo carousel from `public/how-it-works/intelligent-processing/`.
+ * Step 03 shows the growth stories demo carousel from `public/how-it-works/capture_your_child_growth_stories/`.
  */
 type Step = {
   step: string;
@@ -37,7 +38,7 @@ const steps: Step[] = [
   {
     step: "03",
     title: "Capture your child’s growth stories.",
-    body: "Occudule scans your calendar and to-do list to spot moments where key competencies shine—sending timely nudges with guided probe questions. Already have a moment in mind? Open any event or to-do to log the story directly in your Journey section.",
+    body: "Occudule scans your calendar and to-do list to spot moments where key competencies shine—sending timely nudges with guided probe questions.\nAlready have a moment in mind? Open any event or to-do to log the story directly in your Journey section.",
     imageAlt: "Illustration for capturing a child’s growth stories",
   },
   {
@@ -120,7 +121,9 @@ export function StepsSection() {
                   <h3 className="mt-4 text-xl font-semibold tracking-tight text-white md:text-2xl">
                     {step.title}
                   </h3>
-                  <p className="mt-4 text-sm leading-relaxed text-white/55 md:text-base">{step.body}</p>
+                  <p className="mt-4 whitespace-pre-line text-sm leading-relaxed text-white/55 md:text-base">
+                    {step.body}
+                  </p>
                 </div>
                 {step.step === "01" ? (
                   <StepDemoPanel>
@@ -129,6 +132,10 @@ export function StepsSection() {
                 ) : step.step === "02" ? (
                   <StepDemoPanel>
                     <ProcessingDemo previewOnly />
+                  </StepDemoPanel>
+                ) : step.step === "03" ? (
+                  <StepDemoPanel>
+                    <GrowthStoriesDemo previewOnly />
                   </StepDemoPanel>
                 ) : (
                   <StepIllustration imageSrc={step.imageSrc} imageAlt={step.imageAlt} />
