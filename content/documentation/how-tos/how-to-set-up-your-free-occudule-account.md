@@ -57,13 +57,13 @@ To allow Occudule to process school-related updates, you need to link a **Gmail 
 
 ---
 
-### Platform-Specific Email Setup
+### Email Forwarding Setup
 
-* **Microsoft Users (Outlook / Live / MSN / Hotmail):** Your account setup is complete! Occudule will automatically process incoming emails related to your child's educational institution (matching the names and email domains you entered in your Family Profile).
-* **Gmail Users:** At this time, Occudule does not support direct automatic email processing for Gmail, meaning you will need to forward school-related emails manually. To make this effortless, Occudule generates a unique forwarding address for you in the **Email Forwarding** section:
-  1. Click the **"Add to Contacts"** button.
-  2. A confirmation pop-up will appear stating *"Contact added"* and noting that **Occudule Forward** has been saved to your Google Contacts (`contacts.google.com`). 
-  3. Tap **OK**. You can now easily search for "Occudule Forward" whenever you need to forward school emails from Gmail.
+Gmail and Microsoft users both forward school-related emails to Occudule. Occudule generates a unique forwarding address for you in the **Email Forwarding** section:
+
+1. Click the **"Add to Contacts"** button.
+2. A confirmation pop-up will appear stating *"Contact added"* and noting that **Occudule Forward** has been saved to your Google Contacts or Outlook contacts.
+3. Tap **OK**. You can now search for "Occudule Forward" whenever you need to forward school emails from Gmail or Outlook.
 
 ---
 

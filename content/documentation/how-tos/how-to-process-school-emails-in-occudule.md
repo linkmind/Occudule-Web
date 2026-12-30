@@ -1,10 +1,10 @@
 ---
 title: How to Process School Emails in Occudule
-description: Process school and activity emails in Occudule. Microsoft inboxes sync automatically; Gmail users forward to a unique address, then confirm Event or Info.
+description: Process school and activity emails in Occudule. Gmail and Microsoft users forward to a unique address, then confirm Event or Info.
 order: 2
 ---
 
-Occudule turns school and activity emails into a clear family hub. Microsoft inboxes are processed automatically. Gmail users forward the messages they want Occudule to handle. In both cases, you confirm whether each message is an **Event** or **Info**, then choose to save it or discard it.
+Occudule turns school and activity emails into a clear family hub. Gmail and Microsoft users forward the messages they want Occudule to handle. You then confirm whether each message is an **Event** or **Info**, and choose to save it or discard it.
 
 If you have not finished account setup yet, start with [how to create and set up your free Occudule account](/documentation/how-tos/how-to-set-up-your-free-occudule-account).
 
@@ -14,29 +14,29 @@ If you have not finished account setup yet, start with [how to create and set up
 
 * Complete your **Family Profile**, including each child’s school and any other education institutions (clubs, teams, or programs). Occudule uses those names and email domains to recognize relevant mail.
 * Connect a **Gmail** or **Microsoft** mailbox (Outlook, Hotmail, Live, or MSN) for school mail. See [how to create and set up your free Occudule account](/documentation/how-tos/how-to-set-up-your-free-occudule-account) if that step is still open.
-* Gmail users should also add **Occudule Forward** to Google Contacts. That step is in **Platform-Specific Email Setup** in the same setup guide.
+* Add your unique Occudule forwarding address to your contacts. That step is in **Email Forwarding Setup** in the same setup guide.
 
 ---
 
 ## Step 1: Send school emails to Occudule
 
-### Microsoft users (Outlook, Hotmail, Live, or MSN)
-
-After your mailbox is connected, you do not need to forward anything. Occudule watches your inbox and processes incoming messages related to the schools and institutions on your Family Profile.
-
-When a matching email arrives, you receive a push notification on your phone. Tap it to open Occudule. You are taken to **Notification Center**, with the unread notification at the top of today’s date.
+Occudule does not scan your Gmail or Microsoft inbox automatically. Forward the school or activity emails you want processed to your unique Occudule address.
 
 ### Gmail users
 
-Occudule does not scan your Gmail inbox automatically. Forward the school or activity emails you want processed to your unique Occudule address.
-
 1. Open the email in Gmail and tap **Forward**.
-2. In the recipient field, type **Occu** or **Occudule**. Your exclusive forwarding address should autofill if **Occudule Forward** is in Google Contacts.
+2. In the recipient field, type **Occu** or **Occudule**. Your unique forwarding address should autofill if it is saved in Google Contacts.
+3. Tap **Send**.
+
+### Microsoft users (Outlook, Hotmail, Live, or MSN)
+
+1. Open the email in Outlook and tap **Forward**.
+2. In the recipient field, type **Occu** or **Occudule**. Your unique forwarding address should autofill if it is saved in Outlook contacts.
 3. Tap **Send**.
 
 Then open **Notification Center** in Occudule. The forwarded message appears as an unread notification at the top of today’s date. If you do not see it yet, tap the **refresh** icon at the top of the screen.
 
-Need the forwarding address or **Add to Contacts** steps? See [Platform-Specific Email Setup](/documentation/how-tos/how-to-set-up-your-free-occudule-account) in the free account guide.
+Need the forwarding address or **Add to Contacts** steps? See [Email Forwarding Setup](/documentation/how-tos/how-to-set-up-your-free-occudule-account) in the free account guide.
 
 ---
 

@@ -108,7 +108,7 @@ Choose this option if the children on your account are the **same** children alr
 
 * All child profiles on your account will be removed.
 * You will join the family group using the group owner's child profiles.
-* Email forwarding (Gmail) or inbox syncing (Microsoft) on your account will be turned off.
+* Email forwarding on your account will be turned off.
 * Your calendar connection will remain linked.
 
 ### Option 2: Bring child profiles into the family group
