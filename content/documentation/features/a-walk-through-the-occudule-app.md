@@ -157,7 +157,7 @@ Each card can include the event or info name, institution, sender, date, a short
 
 If you are caught up, Occudule shows **You're all caught up!** with shortcuts to add a manual event or open Settings. A child sign-in still sees this section and does not see the add-event shortcut.
 
-Microsoft accounts can be connected for school mail. Gmail users forward the messages they want processed. Both paths are in [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
+Gmail and Microsoft users forward the messages they want processed. The steps are in [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
 
 ### Journey Summary as of Today
 
@@ -266,7 +266,7 @@ Typical types include:
 
 Tap an unread item to open the confirmation or detail screen. The same confirmations open from a phone push notification. Long-press to select one or more rows and mark them read or unread, or delete them. Tap the magnifying glass (or the pinned search bar after you scroll) to search notifications.
 
-If a Gmail forward is missing, open this tab and tap **refresh**. The full confirm-and-save flow is in [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
+If a forwarded email is missing, open this tab and tap **refresh**. The full confirm-and-save flow is in [how to process school emails in Occudule](/documentation/how-tos/how-to-process-school-emails-in-occudule).
 
 ---
 

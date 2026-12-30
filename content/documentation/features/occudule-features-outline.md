@@ -12,7 +12,7 @@ Occudule reads school and activity email and pulls out the child, the school, da
 
 ## Email Processing (Gmail and Microsoft)
 
-Microsoft accounts (Outlook, Live, MSN, and Hotmail) can be connected for school mail. Gmail users forward the messages they want Occudule to handle to a unique address. Both paths are in the processing guide above. If you signed in with Apple, connect a Gmail or Microsoft mailbox separately: [how to connect email after Sign in with Apple](/documentation/how-tos/how-to-connect-email-after-sign-in-with-apple).
+Gmail and Microsoft users (Outlook, Live, MSN, and Hotmail) connect the mailbox, add their unique Occudule forwarding address to contacts, then forward the messages they want Occudule to handle. The steps are in the processing guide above. If you signed in with Apple, connect a Gmail or Microsoft mailbox separately: [how to connect email after Sign in with Apple](/documentation/how-tos/how-to-connect-email-after-sign-in-with-apple).
 
 ## Attachment Analysis
 

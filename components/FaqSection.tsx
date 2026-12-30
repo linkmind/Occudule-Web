@@ -5,7 +5,7 @@ import { SectionHeader } from "@/components/SectionHeader";
 const faqs: { q: string; a: ReactNode; text?: string }[] = [
   {
     q: "How does Occudule connect to my email?",
-    a: "You authorize read access through standard OAuth providers (e.g. Google or Microsoft). We sync threads to prioritize and draft—never to sell your data.",
+    a: "Connect your Gmail or Microsoft account (Outlook, Live, MSN, or Hotmail) and add your unique Occudule forwarding address to your contacts. Then forward school and activity emails to that address for processing.",
   },
   {
     q: "I signed in with Apple. Why is the sync email box empty?",
